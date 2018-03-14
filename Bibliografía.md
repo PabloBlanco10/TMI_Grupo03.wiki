@@ -8,7 +8,12 @@
 
 [https://github.com/nickoala/telepot](https://github.com/nickoala/telepot)
 
+### **Telegram Bot API**
+
+[https://core.telegram.org/bots/api#message](https://core.telegram.org/bots/api#message)
 
 ### **Enviar video y ubicación**
 
 [https://geekytheory.com/telegram-programando-un-bot-en-python/](https://geekytheory.com/telegram-programando-un-bot-en-python/)
+
+[Ubicación](https://github.com/eternnoir/pyTelegramBotAPI/issues/175)
