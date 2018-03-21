@@ -17,3 +17,8 @@
 [https://geekytheory.com/telegram-programando-un-bot-en-python/](https://geekytheory.com/telegram-programando-un-bot-en-python/)
 
 [Ubicación](https://github.com/eternnoir/pyTelegramBotAPI/issues/175)
+
+### **Telegram Bot API functions and examples**
+
+
+[https://github.com/python-telegram-bot/python-telegram-bot/wiki/Code-snippets](https://github.com/python-telegram-bot/python-telegram-bot/wiki/Code-snippets)
