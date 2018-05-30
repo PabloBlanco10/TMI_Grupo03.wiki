@@ -129,7 +129,7 @@ Cuando el usuario inicia una conversación con el bot por primera vez tiene dos 
 ![](https://github.com/PabloBlanco10/TMI_Grupo03/blob/master/Documentacion/Imagenes/Imagen7.png)
 ![](https://github.com/PabloBlanco10/TMI_Grupo03/blob/master/Documentacion/Imagenes/Imagen8.png)
 
-Cuando se inicie la conversación el bot le envía un mensaje preguntando si le apetece ir al cine. Si el usuario dice que no, el bot le contesta de manera graciosa. 
+Cuando se inicie la conversación el bot le envía un mensaje preguntando si le apetece ir al cine. Si el usuario dice que no, el bot le contesta y le envía una imagen. 
 
 Por otro lado si el usuario dice que sí, se le muestra una lista con los comandos que tiene disponible para utilizar. Todos ellos se pueden o seleccionar pinchando a los comandos, como aparece en la imagen superior o escribiendo el comando por teclado.
 
