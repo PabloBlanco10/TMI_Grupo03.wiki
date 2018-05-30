@@ -88,9 +88,12 @@ Al desarrollar un bot sobre Telegram, se facilita la interacción del usuario co
 
 El prototipo inicial antes de comenzar con la implementación se puede resumir en las siguientes pantallas.
 
-Imagine 1 2 3
-456
-
+![](https://github.com/PabloBlanco10/TMI_Grupo03/blob/master/Documentacion/Imagenes/Imagen1.png)
+![](https://github.com/PabloBlanco10/TMI_Grupo03/blob/master/Documentacion/Imagenes/Imagen2.png)
+![](https://github.com/PabloBlanco10/TMI_Grupo03/blob/master/Documentacion/Imagenes/Imagen3.png)
+![](https://github.com/PabloBlanco10/TMI_Grupo03/blob/master/Documentacion/Imagenes/Imagen4.png)
+![](https://github.com/PabloBlanco10/TMI_Grupo03/blob/master/Documentacion/Imagenes/Imagen5.png)
+![](https://github.com/PabloBlanco10/TMI_Grupo03/blob/master/Documentacion/Imagenes/Imagen6.png)
 
 ### ¿Qué hemos hecho?
 
@@ -123,13 +126,15 @@ El usuario puede buscar una película que se encuentre en cartelera, mediante el
 
 Cuando el usuario inicia una conversación con el bot por primera vez tiene dos opciones, una de ellas pulsando el botón start y otra escribir el comando /start. Además siempre puede escribir cualquiera de los comandos que hay disponibles.
 
-Immagine 7 8
+![](https://github.com/PabloBlanco10/TMI_Grupo03/blob/master/Documentacion/Imagenes/Imagen7.png)
+![](https://github.com/PabloBlanco10/TMI_Grupo03/blob/master/Documentacion/Imagenes/Imagen8.png)
 
 Cuando se inicie la conversación el bot le envía un mensaje preguntando si le apetece ir al cine. Si el usuario dice que no, el bot le contesta de manera graciosa. 
 
 Por otro lado si el usuario dice que sí, se le muestra una lista con los comandos que tiene disponible para utilizar. Todos ellos se pueden o seleccionar pinchando a los comandos, como aparece en la imagen superior o escribiendo el comando por teclado.
 
-Immagine 9 10
+![](https://github.com/PabloBlanco10/TMI_Grupo03/blob/master/Documentacion/Imagenes/Imagen9.png)
+![](https://github.com/PabloBlanco10/TMI_Grupo03/blob/master/Documentacion/Imagenes/Imagen10.png)
 
 **/buscarCine**
 
@@ -137,14 +142,18 @@ Cuando el usuario selecciona la opción de /buscarCine, le aparecerá una lista 
 
 Cuando el usuario elija el cine que prefiere, el bot le enviará las películas que hay en cartelera en ese momento y en ese cine.
 
-Immagine 11 12
+![](https://github.com/PabloBlanco10/TMI_Grupo03/blob/master/Documentacion/Imagenes/Imagen11.png)
+![](https://github.com/PabloBlanco10/TMI_Grupo03/blob/master/Documentacion/Imagenes/Imagen12.png)
 
 A continuación, el usuario podrá elegir una de las películas que se han mostrado. Cuando éste selecciona la película, se muestra un mensaje informativo indicando que se está buscando la información de esa película.
 
 Al seleccionar una película se envían automáticamente su cartel, los pases que hay para ese día, en el cine elegido, para esa película y seis botones, para poder ver distintos datos de la película como son: el director, el reparto, las valoraciones que pueden ir de cero a diez estrellas, la sinopsis, la duración de la película y los géneros
 
-Immagine 13, 14
-         15, 16
+![](https://github.com/PabloBlanco10/TMI_Grupo03/blob/master/Documentacion/Imagenes/Imagen13.png)
+![](https://github.com/PabloBlanco10/TMI_Grupo03/blob/master/Documentacion/Imagenes/Imagen14.png)
+
+![](https://github.com/PabloBlanco10/TMI_Grupo03/blob/master/Documentacion/Imagenes/Imagen15.png)
+![](https://github.com/PabloBlanco10/TMI_Grupo03/blob/master/Documentacion/Imagenes/Imagen16.png)
 
 **/buscarPelicula**
 
@@ -155,30 +164,34 @@ Si el usuario no introduce después del comando el nombre de la película, el bo
 Si el usuario escribe el comando seguido del nombre de la película, se muestra los nombres de los cines en los que se proyecta esa película.
 Además el nombre que escribe no tiene que ser exactamente el de la película. Si el usuario escribe una palabra que contiene algunas de las películas, se mostrará esas películas y los cines en las que se proyectan.
 
-Immagine 17 18
+![](https://github.com/PabloBlanco10/TMI_Grupo03/blob/master/Documentacion/Imagenes/Imagen17.png)
+![](https://github.com/PabloBlanco10/TMI_Grupo03/blob/master/Documentacion/Imagenes/Imagen18.png)
 
 **/cineCercano**
 
 Si el usuario decide utilizar la opción de /cineCercano el bot le pide al usuario que envíe su localización.
 Cuando el usuario envía su ubicación, el bot comienza a calcular las distancias entre los cines que existen en la base de datos.
 
-Immagine 19 20
+![](https://github.com/PabloBlanco10/TMI_Grupo03/blob/master/Documentacion/Imagenes/Imagen19.png)
+![](https://github.com/PabloBlanco10/TMI_Grupo03/blob/master/Documentacion/Imagenes/Imagen20.png)
 
 En cuanto el bot recibe la localización del usuario, envía las ubicaciones y los nombres de los tres cines mas cercanos a su ubicación. Por último le muestra de nuevo el menú con los comandos.
 
-Immagine 21 22
+![](https://github.com/PabloBlanco10/TMI_Grupo03/blob/master/Documentacion/Imagenes/Imagen21.png)
+![](https://github.com/PabloBlanco10/TMI_Grupo03/blob/master/Documentacion/Imagenes/Imagen22.png)
 
 ### Notificación Película Nueva
 
 El usuario recibirá una notificación cuando se inserte una nueva película a la base de datos, indicando cual es la nueva película.
 
-Immagine 23 24
+![](https://github.com/PabloBlanco10/TMI_Grupo03/blob/master/Documentacion/Imagenes/Imagen23.png)
+![](https://github.com/PabloBlanco10/TMI_Grupo03/blob/master/Documentacion/Imagenes/Imagen24.png)
 
 **/help**
 
 El usuario puede en cualquier momento utilizar el comando /help y ver los comandos que tiene disponibles.
 
-Immagine 25
+![](https://github.com/PabloBlanco10/TMI_Grupo03/blob/master/Documentacion/Imagenes/Imagen25.png)
 
 ### Problemas
 
@@ -245,5 +258,4 @@ Por lo tanto, en general nuestra experiencia ha sido buena tanto con el proyecto
 [Requests](http://docs.python-requests.org/en/master/)
 
 [BeautifulSoup](https://www.crummy.com/software/BeautifulSoup/bs4/doc/)
-
 
